@@ -2,15 +2,12 @@
 
 面向零基础 408 考研学习者的数据结构规则怪谈互动游戏。项目使用真实情境、动态图解、分角色朗读、即时答题和进度奖励，帮助对抽象概念有畏惧感的学习者建立直觉。
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-d8af62.svg)](LICENSE)
+[![GitHub Pages](https://img.shields.io/badge/在线体验-GitHub%20Pages-ce3443.svg)](https://zxcasdfghjkl1234567890.github.io/data-structure-night-archive/)
+
 ## 在线体验
 
-[直接体验数据结构禁忌档案馆](https://data-structure-night-archive.clear-book-1309.chatgpt.site/)
-
-GitHub Pages 发布完成后，也可以通过以下地址访问：
-
-```text
-https://你的GitHub用户名.github.io/data-structure-night-archive/
-```
+[直接体验数据结构禁忌档案馆](https://zxcasdfghjkl1234567890.github.io/data-structure-night-archive/)
 
 ## 功能
 
@@ -28,7 +25,8 @@ https://你的GitHub用户名.github.io/data-structure-night-archive/
 ```text
 .
 |-- index.html              # 完整游戏源码、样式、内容和交互逻辑
-|-- assets/                 # 章节主视觉和知识点分镜图
+|-- images/                 # 网站直接加载的轻量版章节和分镜图片
+|-- assets/                 # 原始高清视觉资源
 |-- .github/workflows/      # GitHub Pages 自动发布配置
 |-- CONTRIBUTING.md         # 参与贡献说明
 |-- SECURITY.md             # 安全问题反馈说明
@@ -77,3 +75,5 @@ http://127.0.0.1:8080/
 ## 开源协议
 
 除另有标注外，本仓库的代码、文本和项目内视觉资源使用 [MIT License](LICENSE)。
+
+本项目为公开开源项目。任何人都可以在保留许可证和版权声明的前提下使用、修改、分发或二次开发。
